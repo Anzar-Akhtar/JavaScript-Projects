@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(240, 234, 234);
+}
+
+.container{
+    height: 300px;
+    width: 400px;
+    margin-top: 60px;
+    background-color: black;
+    border: 2px, solid, white;
+    border-radius: 22px;
+    color: yellow;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1{
+    color: aqua;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 2.5rem;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.clock-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+
+#clock{
+    font-size: 40px;
+}
