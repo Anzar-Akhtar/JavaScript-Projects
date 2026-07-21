@@ -1,0 +1,79 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#0f172a,#1e293b,#334155);
+}
+
+.container{
+    width: 430px;
+    padding: 40px;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px); /*Ye container ke peeche wali cheez ko blur karta hai. */
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+h1{
+    color: white;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+#timer{
+    font-size: 60px;
+    font-weight: bold;
+    color: #38bdf8;
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+button{
+    padding: 12px 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(255,255,255,.15);
+}
+
+button:active{
+    transform: scale(0.95);
+}
+
+#startBtn{
+    background: #22c55e;
+    color: white;
+}
+
+#stopBtn{
+    background: #ef4444;
+    color: white;
+}
+
+#resetBtn{
+    background: #3b82f6;
+    color: white;
+}
